@@ -1,0 +1,33 @@
+{
+ "n": 6075,
+ "name": "Neighborhood Health Curator",
+ "function": "Organizer of prescriptions and medical follow-ups",
+ "palette": "#fb7185",
+ "layout": "shelf",
+ "port": 60750,
+ "defaults": [
+  24.0,
+  10.0,
+  2.0,
+  5.0
+ ],
+ "result": [
+  14,
+  2.8,
+  20.0,
+  41.67
+ ],
+ "inputs": [
+  "Prescriptions and follow-ups to organize",
+  "Already organized",
+  "Organized per week",
+  "Weeks of organizing"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"38\" y=\"34\" width=\"44\" height=\"68\" rx=\"8\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"6\"/><path d=\"M48 34 v-8 h24 v8 M50 58 h20 M50 74 h20\" stroke=\"#fb7185\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M60 84 v12 M54 90 h12\" stroke=\"#fb7185\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
